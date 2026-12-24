@@ -1,0 +1,34 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.example.huaren"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.huaren"
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName "0.1"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation files("libs/sherpa-onnx-1.12.15.aar")
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.24"
+    testImplementation "junit:junit:4.13.2"
+}

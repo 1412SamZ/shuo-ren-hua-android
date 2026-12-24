@@ -1,0 +1,11 @@
+<resources>
+    <color name="ink">#F0F4F7</color>
+    <color name="muted">#9AA7B5</color>
+    <color name="faint">#687583</color>
+    <color name="canvas">#0D1117</color>
+    <color name="panel">#171F29</color>
+    <color name="line">#2A3541</color>
+    <color name="accent">#B4F169</color>
+    <color name="accent_dark">#15200D</color>
+    <color name="danger">#F3A17A</color>
+</resources>

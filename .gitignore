@@ -1,0 +1,5 @@
+.gradle/
+build/
+app/build/
+local.properties
+app/src/main/assets/model/model.int8.onnx
