@@ -12,11 +12,11 @@
 
 APK 输出在 `app/build/outputs/apk/debug/app-debug.apk`。
 
-仓库不把 229 MB 的 ONNX 权重提交到普通 Git 历史（GitHub 单文件限制为 100 MB）。GitHub Release `v0.1.0` 会提供 `sensevoice-model.int8.onnx` 和可直接安装的 APK。下载模型后放到 `app/src/main/assets/model/model.int8.onnx`，再执行构建：
+仓库不把 229 MB 的 ONNX 权重提交到普通 Git 历史（GitHub 单文件限制为 100 MB）。GitHub Release `v0.1.0` 会提供 `model.int8.onnx` 和可直接安装的 APK。下载模型后放到 `app/src/main/assets/model/model.int8.onnx`，再执行构建：
 
 ```bash
 gh release download v0.1.0 --repo 1412SamZ/shuo-ren-hua-android \
-  --pattern sensevoice-model.int8.onnx --dir app/src/main/assets/model
+  --pattern model.int8.onnx --dir app/src/main/assets/model
 ./gradlew assembleDebug
 ```
 
